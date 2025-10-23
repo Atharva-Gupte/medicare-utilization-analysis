@@ -1,0 +1,18 @@
+# Test and scratch files
+Test Queries.sql
+test_queries.sql
+scratch.sql
+temp.sql
+
+# SQL Server files
+*.bak
+*.mdf
+*.ldf
+
+# Temp files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
